@@ -5,7 +5,7 @@ export default defineAstroPaperConfig({
     url: "https://my-tech-blog.vinayprasadpatil.workers.dev/",
     title: "Vinay's Engineering Notes",
     description: "Notes on distributed systems, AI coding agents, and developer workflows.",
-    author: "Vinay Prasad Patil",
+    author: "Vinay",
     profile: "https://t.co/cXByMiHBbA",
     ogImage: "default-og.jpg",
     lang: "en",
