@@ -1,4 +1,4 @@
-# Vinay Prasad Patil's Tech Blog
+# Vinay's Tech Blog
 
 A minimal, responsive, accessible, and SEO-friendly tech blog.
 
