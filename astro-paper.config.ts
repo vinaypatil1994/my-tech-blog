@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://my-tech-blog.vinayprasadpatil.workers.dev/",
+    url: "https://my-tech-blog.vpatilpages.workers.dev/",
     title: "Vinay's Engineering Notes",
     description: "Notes on distributed systems, AI coding agents, and developer workflows.",
     author: "Vinay",
