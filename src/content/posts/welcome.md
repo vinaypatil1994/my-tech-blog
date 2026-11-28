@@ -1,5 +1,5 @@
 ---
-author: Vinay Prasad Patil
+author: Vinay
 pubDatetime: 2026-11-28T07:30:00Z
 title: Welcome to My Engineering Notes
 slug: welcome-to-my-engineering-notes
