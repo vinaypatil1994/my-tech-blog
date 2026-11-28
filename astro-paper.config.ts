@@ -2,14 +2,14 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
-    title: "AstroPaper",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
-    author: "Sat Naing",
-    profile: "https://satna.ing",
+    url: "https://my-tech-blog.vinayprasadpatil.workers.dev/",
+    title: "Vinay's Engineering Notes",
+    description: "Notes on distributed systems, AI coding agents, and developer workflows.",
+    author: "Vinay Prasad Patl",
+    profile: "https://t.co/cXByMiHBbA",
     ogImage: "default-og.jpg",
     lang: "en",
-    timezone: "Asia/Bangkok",
+    timezone: "Asia/Kolkata",
     dir: "ltr",
   },
   posts: {
@@ -29,8 +29,8 @@ export default defineAstroPaperConfig({
     toc: true,
   },
   socials: [
-    { name: "github",   url: "https://github.com/satnaing/astro-paper" },
-    { name: "x",        url: "https://x.com/username" },
+    { name: "github",   url: "https://github.com/vinaypatil1994/my-tech-blog" },
+    { name: "x",        url: "https://x.com/vip383" },
     { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
     { name: "mail",     url: "mailto:yourmail@gmail.com" },
   ],
